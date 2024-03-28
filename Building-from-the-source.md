@@ -13,6 +13,9 @@
 
 ### 2.8 Rust
 
+   Since 68.13 I went to rust 1.45, also this stage is the most diffcult one, in addition the stupid shim cmake refuses to work with ewdk and
+   also to be fixed. So far can take regular rust to build version for win7 and vista may be too, anyway to have wim7 machine for building. 
+
    You are to build own rust compiler, and x64 required
    For mypal68 i took version 1.35
    I have built x86 rust first but it fails with out of memory on mypal building.
@@ -37,6 +40,7 @@
    docs = false
 
 ### 2.8.2 Rust building
+
    Put my [rust patch](https://github.com/Feodor2/Mypal68/files/11271049/0001-rust-0111.patch) in the rust src dir and apply it
    under mozilla-build launch "python x.py"
    It begins downloads a bunch of files including llvm source
@@ -75,4 +79,6 @@
 
 ## 3. Building
 
-   to be continue...
+   Almost the same as the old mypal
+   default [.mozconfig](https://github.com/Feodor2/Mypal68/files/14795456/default.mozconfig.txt)
+
