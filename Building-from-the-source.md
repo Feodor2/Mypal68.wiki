@@ -24,7 +24,11 @@
    I used the same build tools as for the old mypal (mozilla-build and ewdk)
    also cmake is required - i took version 3.21.3 CMake suite maintained and supported by Kitware (kitware.com/cmake). 
 
-### 2.8.1 Rust config
+### 2.8.1 Get source and config
+*    git clone https://github.com/rust-lang/rust
+*    git checkout 1.52.0
+*    git submodule init
+*    git submodule update
 
    The config inside the "config.toml"
 
@@ -40,14 +44,7 @@
    docs = false
 
 ### 2.8.2 Rust building
-
-2.8.2.1 Get source
-   git clone https://github.com/rust-lang/rust
-   git checkout 1.52.0
-   git submodule init
-   git submodule update
-   
-2.8.2.2 Put my rust patch in the rust src dir and apply it
+   Put my rust patch in the rust src dir and apply it
    under mozilla-build launch "python x.py"
    It begins downloads a bunch of files including llvm source
    Builds something then again downloads another bunch and so ans so...
