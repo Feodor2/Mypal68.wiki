@@ -41,13 +41,17 @@
 
 ### 2.8.2 Rust building
 
-   Put my [rust patch](https://github.com/Feodor2/Mypal68/files/11271049/0001-rust-0111.patch) in the rust src dir and apply it
+2.8.2.1 Get source
+   git clone https://github.com/rust-lang/rust
+   git checkout 1.52.0
+   git submodule init
+   git submodule update
+   
+2.8.2.2 Put my rust patch in the rust src dir and apply it
    under mozilla-build launch "python x.py"
    It begins downloads a bunch of files including llvm source
    Builds something then again downloads another bunch and so ans so...
    So the internet connection required all the way, to bother how to prevent this behavior.
-   I did not bother what llvm it has taken but it failed on llvm first time, so needed a [patch](https://github.com/Feodor2/Mypal68/files/11271052/0001-llvm-1111.patch) too, put in the llvm src and apply
-   Continue and it is to be complete normally
    Now you have x86 rust and the part of it is needed later
    Change in the rust config all "i686" to "x86_64"
    Build x64 rust by "python x.py" again
