@@ -13,11 +13,11 @@
 
 ### 2.8 Rust
 
-   Since 68.13 I went to rust 1.45, also this stage is the most diffcult one, in addition the stupid shim cmake refuses to work with ewdk and
+   Since 68.13 I went to rust 1.45, and since 74 - [1.52](https://github.com/user-attachments/files/25846510/0001-rust152.patch)
+ also this stage is the most diffcult one, in addition the stupid shim cmake refuses to work with ewdk and
    also to be fixed. So far can take regular rust to build version for win7 and vista may be too, anyway to have wim7 machine for building. 
 
    You are to build own rust compiler, and x64 required
-   For mypal68 i took version 1.35
    I have built x86 rust first but it fails with out of memory on mypal building.
    So build both x86 and x64 rusts.
    Building the rust such a hassle.
@@ -65,11 +65,12 @@
 ### 2.9 cbindgen
 
    This rust program also required
-   I simple have taken by "C:\dev\git\bin\git clone https://github.com/eqrion/cbindgen" and compiled with my rust.
 
-   I got some stupid error don't recall when i compiled it by "cargo" so you may do have it too, then compile it without cargo.
-
-   Add to the path
+1. git clone https://github.com/eqrion/cbindgen
+2. go to cbindgen
+3. git checkout v0.20.0
+4. cargo build
+5. Add to the path
 
 ### 2.10 clang-cl
 
