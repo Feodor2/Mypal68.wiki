@@ -75,7 +75,7 @@
 
 ### 2.10 clang-cl
 
-   Take it x86_64-pc-windows-msvc version 9.0.0
+   Take it x86_64-pc-windows-msvc version [9.0.1](https://github.com/llvm/llvm-project/releases/download/llvmorg-9.0.1/LLVM-9.0.1-win64.exe)
    Strange but there was missed "llvm-config.exe" so take it from rusts "build\x86_64-pc-windows-msvc\llvm\bin"
    Don't forget to add to the path
 
