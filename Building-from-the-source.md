@@ -83,4 +83,3 @@
 
    Almost the same as the old mypal
    default [.mozconfig](https://github.com/Feodor2/Mypal68/files/14795456/default.mozconfig.txt)
-
