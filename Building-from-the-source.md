@@ -15,13 +15,13 @@
 
    Since 68.13 I went to rust 1.45, and now - [1.62]((https://github.com/user-attachments/files/26712287/0001-rust162.patch))
  also this stage is the most diffcult one, in addition the stupid shim cmake refuses to work with ewdk and
-   also to be fixed. So far can take regular rust to build version for win7 and vista may be too, anyway to have wim7 machine for building. 
+   also to be fixed. So far can take regular rust to build version for win7 and vista may be too, anyway to have win7 machine for building. 
 
    You are to build own rust compiler, and x64 required
    I have built x86 rust first but it fails with out of memory on mypal building.
    So build both x86 and x64 rusts.
    Building the rust such a hassle.
-   I used the same build tools as for the old mypal (mozilla-build and ewdk)
+   I used the same build tools as for the old mypal (mozilla-build and ewdk, notice that 1.62 requires newer cl 19.29.30140)
    also cmake is required - i took version 3.21.3 CMake suite maintained and supported by Kitware (kitware.com/cmake). 
 
 ### 2.8.1 Get source and config
