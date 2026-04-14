@@ -13,7 +13,7 @@
 
 ### 2.8 Rust
 
-   Since 68.13 I went to rust 1.45, and since 74 - [1.52](https://github.com/user-attachments/files/25846510/0001-rust152.patch)
+   Since 68.13 I went to rust 1.45, and now - [1.62]((https://github.com/user-attachments/files/26712287/0001-rust162.patch))
  also this stage is the most diffcult one, in addition the stupid shim cmake refuses to work with ewdk and
    also to be fixed. So far can take regular rust to build version for win7 and vista may be too, anyway to have wim7 machine for building. 
 
@@ -26,34 +26,45 @@
 
 ### 2.8.1 Get source and config
 *    git clone https://github.com/rust-lang/rust
-*    git checkout 1.52.0
+*    git checkout 1.62.1
 *    git submodule init
 *    git submodule update
 
    The config inside the "config.toml"
 
-   Set these:
+   My set is:
 
-   [llvm]
-   targets = "X86"
-   experimental-targets = ""
-   [build]
-   build = "i686-pc-windows-msvc"
-   host = "i686-pc-windows-msvc"
-   target = "i686-pc-windows-msvc"
-   docs = false
+   [llvm]\
+   ninja = false\
+   targets = "X86"\
+   experimental-targets = ""\
+   [build]\
+   build = "i686-pc-windows-msvc"\
+   host = "i686-pc-windows-msvc"\
+   target = "i686-pc-windows-msvc"\
+   build-dir = "b:/rust/build"\
+   docs = false\
+   extended = true\
+   tools = ["cargo", "rustfmt"]
 
-### 2.8.2 Rust building
+### 2.8.2 Cargo patch
+   It has very annoying such a checksum feature.
+   If to make change and any change, remove redundant space for example it fails to build with complains about checksum.
+   Formerly have to do the stupid job for fix these checksums.
+   So patch it [0002-cargo.patch](https://github.com/user-attachments/files/26713132/0002-cargo.patch)
+   Without it will fail to build because I do not care about checksums anymore 
+
+### 2.8.3 Rust building
    Put my rust patch in the rust src dir and apply it
    under mozilla-build launch "python x.py"
-   It begins downloads a bunch of files including llvm source
+   It begins downloads a bunch of files
    Builds something then again downloads another bunch and so ans so...
    So the internet connection required all the way, to bother how to prevent this behavior.
    Now you have x86 rust and the part of it is needed later
    Change in the rust config all "i686" to "x86_64"
    Build x64 rust by "python x.py" again
    
-### 2.8.3 Make install
+### 2.8.4 Make install
 
    Complete rust compiler will be inside "build\x86_64-pc-windows-msvc\stage2"
    I have copied it in the "C:\dev\rust135" and added "C:\dev\rust135\bin" into the path
