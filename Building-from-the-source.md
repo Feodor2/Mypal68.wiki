@@ -13,7 +13,7 @@
 
 ### 2.8 Rust
 
-   Since 68.13 I went to rust 1.45, and now - [1.62]((https://github.com/user-attachments/files/26712287/0001-rust162.patch))
+   Since 68.13 I went to rust 1.45, and now - [1.62](https://github.com/user-attachments/files/26712287/0001-rust162.patch)
  also this stage is the most diffcult one, in addition the stupid shim cmake refuses to work with ewdk and
    also to be fixed. So far can take regular rust to build version for win7 and vista may be too, anyway to have win7 machine for building. 
 
