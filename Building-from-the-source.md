@@ -4,15 +4,26 @@
 ## 2. Software
 
 ### 2.1 System
-
    windows 7 x64 required
 
-### 2.2 ...skipped...
+### 2.2 Git
+  Download at https://git-scm.com/ and install, or may take portable.
+  Execute these commands....
 
-  look https://github.com/Feodor2/Mypal/wiki/building-from-the-source
+### 2.3 Visual Studio or EWDK
+I do not like regular Visual Studio, with its junk and onlineness requirement, so i do not use it. Good Microsoft cares for me too, and made available good build tools without junk. They are in the iso file, and ready for usage anywhere, no need to do install. Download, unpack or mount iso.[EWDK for Windows 10, version 1809](https://download.microsoft.com/download/9/F/9/9F9F709B-C0E6-4B89-90C2-CDE3059C61CF/EWDK_rs5_release_svc_prod2_17763_190129-1747.iso)
+
+### 2.4 DirectX SDK
+Download [june 2010](https://archive.org/details/dxsdk_jun10) and install
+
+### 2.5 Mozilla build tools
+I use version [3.2](https://ftp.mozilla.org/pub/mozilla/libraries/win32/MozillaBuildSetup-3.2.exe). You are to craft own bat file for use with alternate compiler. Write your actual paths there and put inside mozilla-build folder
+
+### 2.6 Nasm
+
+### 2.7 Cmake
 
 ### 2.8 Rust
-
    Since 68.13 I went to rust 1.45, and now - [1.62](https://github.com/user-attachments/files/26712287/0001-rust162.patch)
  also this stage is the most diffcult one, in addition the stupid shim cmake refuses to work with ewdk and
    also to be fixed. So far can take regular rust to build version for win7 and vista may be too, anyway to have win7 machine for building. 
