@@ -7,8 +7,10 @@
    windows 7 x64 required
 
 ### 2.2 Git
-  Download at https://git-scm.com/ and install, or may take portable.
-  Execute these commands....
+  Download at https://git-scm.com/ and install, or may take portable.\
+  Execute these commands:
+*  git config core.autocrlf false
+*  git config core.eof lf
 
 ### 2.3 Visual Studio or EWDK
 I do not like regular Visual Studio, with its junk and onlineness requirement, so i do not use it. Good Microsoft cares for me too, and made available good build tools without junk. They are in the iso file, and ready for usage anywhere, no need to do install. Download, unpack or mount iso.[EWDK for Windows 10, version 1809](https://download.microsoft.com/download/9/F/9/9F9F709B-C0E6-4B89-90C2-CDE3059C61CF/EWDK_rs5_release_svc_prod2_17763_190129-1747.iso)
